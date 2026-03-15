@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Your Personal Finance Assistant - App Landing Page</title>
+<!-- Load Inter Font -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- BEGIN: Tailwind Configuration -->
+<script data-purpose="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#1736cf',
+              dark: '#1129a0',
+              light: '#ebedfa',
+            },
+            pastel: {
+              blue: '#f0f4ff',
+              purple: '#f8f4ff',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'custom': '8px', // Based on ROUND_EIGHT
+          }
+        }
+      }
+    }
+  </script>
+<!-- END: Tailwind Configuration -->
+<style data-purpose="custom-layouts">
+    .hero-gradient {
+      background: linear-gradient(135deg, #f0f4ff 0%, #f8f4ff 100%);
+    }
+    .mockup-shadow {
+      filter: drop-shadow(0 25px 25px rgb(0 0 0 / 0.1));
+    }
+    /* Floating animation for one of the phones to add depth */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+    .animate-float {
+      animation: float 6s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-900 antialiased">
+<!-- BEGIN: Main Hero Section -->
+<section class="hero-gradient relative overflow-hidden min-h-[90vh] flex items-center" data-purpose="hero-section">
+<!-- Background Decorative Elements -->
+<div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="container mx-auto px-6 py-20 relative z-10">
+<div class="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-8">
+<!-- BEGIN: Left Content Column -->
+<div class="w-full lg:w-1/2 space-y-8 text-center lg:text-left">
+<div data-purpose="badge-container">
+<span class="inline-flex items-center px-4 py-1.5 rounded-full text-sm font-semibold bg-white text-primary shadow-sm border border-primary/10">
+              ✨ Smart Budgeting Made Simple
+            </span>
+</div>
+<h1 class="text-5xl lg:text-7xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">
+            Your Personal <br/>
+<span class="text-primary">Finance Assistant</span>
+</h1>
+<p class="text-xl text-slate-600 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+            Take control of your money with AI-powered insights, automated expense tracking, and personalized savings goals. Download now and start your journey to financial freedom.
+          </p>
+<!-- BEGIN: App Store Buttons -->
+<div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-4" data-purpose="download-buttons">
+<!-- App Store Button -->
+<a class="inline-flex items-center px-6 py-3 bg-black text-white rounded-custom hover:bg-slate-800 transition-all shadow-lg hover:shadow-xl active:scale-95 duration-200" href="#">
+<svg class="w-8 h-8 mr-3" fill="currentColor" viewbox="0 0 384 512">
+<path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"></path>
+</svg>
+<div class="text-left">
+<p class="text-[10px] uppercase font-bold leading-none">Download on the</p>
+<p class="text-xl font-semibold leading-tight leading-none">App Store</p>
+</div>
+</a>
+<!-- Play Store Button -->
+<a class="inline-flex items-center px-6 py-3 bg-black text-white rounded-custom hover:bg-slate-800 transition-all shadow-lg hover:shadow-xl active:scale-95 duration-200" href="#">
+<svg class="w-8 h-8 mr-3" fill="currentColor" viewbox="0 0 512 512">
+<path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"></path>
+</svg>
+<div class="text-left">
+<p class="text-[10px] uppercase font-bold leading-none">Get it on</p>
+<p class="text-xl font-semibold leading-tight leading-none">Google Play</p>
+</div>
+</a>
+</div>
+<!-- END: App Store Buttons -->
+<!-- Social Proof / Users -->
+<div class="pt-6 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+<div class="flex -space-x-2">
+<img alt="User 1" class="w-10 h-10 rounded-full border-2 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDau97fVUTEzqRoK5WYfDKR1wyReaS-jc-SkOMUUk8GYk53qbfxRyS78zFJ6RGeKWcUH7CnM53j_FVnD5IZciWKNWrMNCfLth_BuPNiRMjRUm2lbbg_rwTCDsOy9t4FLTYg453UI0o6lEDvgay8HO3PlthhWI3krFCjSlf1C8fQ_SGA-g0rfupkXw4hnnNWScRyFSPkhLpp25Xhpa1Q99Yx6bs71S9vc-Kroqtn_1-ZAXFsxEZMz6UYMcljjmOxbQ8KwjA_S3yjBg"/>
+<img alt="User 2" class="w-10 h-10 rounded-full border-2 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbPEEUV5piYvaKvRhu2Pxepl__INctUmYlXuc1F99-rBXvDECof5y0swoYoc-QGLSdFqR-BvYtCmVBnFuLjHZDqK39woUTBreSiWmE051bsAwdXEjQjsOr9x5FJDaY6XsdXXz3qLb9EzQV-YJa9o27f7unBXM5Err9m5bYPHdMt5Xkil5C94smhj3FgC3x0FfghABuBSX1NFaSyaIWdZARFpj6OOiZJiUGBMd2aR95edru7eA1NyZQxu_ax8g1QT3AMeivg-As-w"/>
+<img alt="User 3" class="w-10 h-10 rounded-full border-2 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDklGGzIZ3eE9caOLRgEHjj2VP72OC0UbZb-AJnomrCXOb8xld6FT16U4u1ewKpgDq3je2HSX1d1d8WYktDmp6SjWVf-Nvb2tYfbQQe526uXFrhrbWQ8sTWUuD5EVokCAFNuSZy2GgeS0IrCznX67J0dLKi_egLkJMsAHlF8-_tBueFfUm6z6yT703onJ0qiX_wCjl20V4TTuyyHW95wlsmC7Yiqwd3wy1HbQvKtjZNUgdIKLY9E_DuXEYWoKWATpqd4XHIwuPWyw"/>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-primary text-white flex items-center justify-center text-xs font-bold">+2k</div>
+</div>
+<p class="text-sm text-slate-500 font-medium italic">Join 20,000+ users managing their wealth.</p>
+</div>
+</div>
+<!-- END: Left Content Column -->
+<!-- BEGIN: Right Mockup Column -->
+<div class="w-full lg:w-1/2 flex justify-center lg:justify-end items-center relative">
+<div class="relative w-full max-w-[500px] flex justify-center">
+<!-- Main Mockup (Back) -->
+<div class="relative z-10 w-[240px] md:w-[280px] lg:w-[300px] mockup-shadow" data-purpose="primary-phone">
+<img alt="App Dashboard Screen" class="rounded-[2.5rem] border-[8px] border-slate-900 bg-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUtmp3WOJehRqR2liPKVty8VzhXX47aD1ejlxI9Q3dzoQqHX_EucKLIB0R5ilZaN_oW-NFkPwvy7Rtmrbj9tf4XqSqpt53TqkvXh22Fb7tWrhRVVUMOfcKz6EaocjgqnCd2SeWbMIvRvzxR1PcuMGO8x4UmL9bjmqu9FJtcNYUEM6SKFjaUTsTOJkvZkad-OAo_klAXQ1YPWK7XBbwPvc18h9nTxLH4cQeYkiHGwB7rHdPr3Jy7AEv4U1LbwLqWiJ0Nze0IC3iFw"/>
+</div>
+<!-- Secondary Mockup (Front/Overlapping) -->
+<div class="absolute -right-4 -bottom-10 lg:-right-10 lg:-bottom-12 z-20 w-[220px] md:w-[260px] lg:w-[280px] mockup-shadow animate-float" data-purpose="secondary-phone">
+<img alt="Spending Categories Screen" class="rounded-[2.5rem] border-[8px] border-slate-900 bg-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATG-F7dQ67A4j-0QisWwDCfCiTaolZZgubUKMnxufZy2ebhs6dvVioxytFfbp28a0tj1fkGetMtNVo_eSW-6eCRyT7lGffscWnKWTxjRgNHsH4OpPcI5_LIQxInQuv0RYRsZbpE3igpWh370Yq2qtXjxYLonfGYPr9_kXckAEOSAeAUIc4kWqo_F0dtntE6xpPwE-qpCAWfdmG41bPO1xiASlxYik9-ZnSqrHu8ZIvsqzt25b6GIdu6xlCuOzP5a9DrlvrGTK4XQ"/>
+</div>
+<!-- Accent Background Shape -->
+<div class="absolute -z-10 w-full h-full bg-primary/5 rounded-full blur-2xl scale-125"></div>
+</div>
+</div>
+<!-- END: Right Mockup Column -->
+</div>
+</div>
+</section>
+<!-- END: Main Hero Section -->
+</body></html>

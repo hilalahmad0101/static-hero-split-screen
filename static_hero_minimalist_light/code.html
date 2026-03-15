@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Simpler Projects, Better Results | SaaS Hero</title>
+<!-- BEGIN: Fonts and Tailwind -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- END: Fonts and Tailwind -->
+<!-- BEGIN: Tailwind Configuration -->
+<script data-purpose="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#1736cf',
+              dark: '#11299e',
+              light: '#e8ebfb'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'custom': '8px',
+          }
+        }
+      }
+    }
+  </script>
+<!-- END: Tailwind Configuration -->
+<style data-purpose="global-typography">
+    body {
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1 {
+      letter-spacing: -0.025em;
+    }
+  </style>
+<style data-purpose="layout-adjustments">
+    /* High whitespace focus for the hero container */
+    .hero-container {
+      padding-top: clamp(4rem, 10vh, 8rem);
+      padding-bottom: clamp(4rem, 10vh, 8rem);
+    }
+    /* Shadow for the main hero image */
+    .hero-image-shadow {
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+<!-- BEGIN: Navigation -->
+<nav class="fixed top-0 left-0 right-0 bg-white/80 backdrop-blur-md z-50 border-b border-slate-100" data-purpose="main-navigation">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center gap-2">
+<!-- Placeholder Logo -->
+<div class="w-8 h-8 bg-primary rounded-custom flex items-center justify-center">
+<div class="w-4 h-4 bg-white rounded-full"></div>
+</div>
+<span class="font-extrabold text-xl tracking-tight">PROJECTLY</span>
+</div>
+<div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+<a class="hover:text-primary transition-colors" href="#">Product</a>
+<a class="hover:text-primary transition-colors" href="#">Solutions</a>
+<a class="hover:text-primary transition-colors" href="#">Pricing</a>
+<a class="hover:text-primary transition-colors" href="#">Customers</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-sm font-semibold px-4 py-2 text-slate-600 hover:text-primary transition-colors">Sign in</button>
+<button class="text-sm font-semibold px-5 py-2.5 bg-primary text-white rounded-custom hover:bg-primary-dark transition-all">Start Free</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- END: Navigation -->
+<!-- BEGIN: Hero Section -->
+<main class="hero-container relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<!-- Headline Group -->
+<div class="max-w-3xl mx-auto mb-12 lg:mb-20">
+<span class="inline-block py-1 px-3 rounded-full bg-primary-light text-primary text-xs font-bold uppercase tracking-wider mb-6">
+          v2.0 is now live
+        </span>
+<h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-slate-900 leading-[1.1] mb-8" data-purpose="hero-headline">
+          Simpler Projects,<br/>Better Results
+        </h1>
+<p class="text-lg md:text-xl text-slate-500 leading-relaxed mb-10 max-w-2xl mx-auto">
+          The all-in-one platform for modern teams to plan, track, and deliver excellence without the usual complexity.
+        </p>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4" data-purpose="hero-buttons">
+<a class="w-full sm:w-auto px-8 py-4 bg-primary text-white font-bold rounded-custom text-lg hover:bg-primary-dark shadow-lg shadow-primary/20 transition-all flex items-center justify-center gap-2" href="#">
+            Get Started Free
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</a>
+<a class="w-full sm:w-auto px-8 py-4 bg-white text-slate-900 border border-slate-200 font-bold rounded-custom text-lg hover:bg-slate-50 transition-all flex items-center justify-center" href="#">
+            Watch Demo
+          </a>
+</div>
+</div>
+<!-- Large High-Res Image Container -->
+<div class="relative max-w-6xl mx-auto" data-purpose="hero-image-wrapper">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary/10 to-transparent blur-2xl opacity-50 -z-10 rounded-full"></div>
+<img alt="Team collaborating on the Projectly platform" class="w-full h-auto rounded-xl hero-image-shadow border border-slate-100 object-cover" height="800" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy70URJYpIwJLbkLCY5lJM-z94mAkecAkokfP9Vd7AbK1c-zQp99bQb4wIhK134xuK9Ja1A_f7nvdLOKkKVUtH_ArS0uwA30kFbnLsWUMzVchl_SHP3HTvk2JAr8cbMp3D5TEax56kHA1TCneA-5qhqe2OS7jduXX4ONgmD_Onn1JH3KVbYwKoUHprAomWHY9oXuDOAaMaPXjTtu2a4gQtKHtUf43eq5Wb93xAxja-707phufRpGtn23kCRRhmiv2GiW2bGvpicQ" width="1200"/>
+<!-- Optional Floating Badge -->
+<div class="absolute -bottom-6 -right-6 hidden lg:flex bg-white p-4 rounded-xl shadow-2xl border border-slate-100 items-center gap-4">
+<div class="flex -space-x-2">
+<img alt="User" class="w-10 h-10 rounded-full border-2 border-white bg-slate-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVADBRT09VzrIGCNm0K6T94qoytvjy_sLEr7zN0iHayoJb4Ep89inBNFN8uq6dNAkJ7g4eNj6_2vxLD6ZnZD4y9VnnFijgZoORTG_M5z3iJy4aIzkcRBd2UWn0qqSQwHeQ1JFwE_7oWZFjCl_4BYmSJKB-cIcUkOBsSdrrN6lNZ1kIOnIMhwSw-1HgZDD6Dv1imUepLm02dvdOY5ili5Cm9U_OcVBPuJCh5-mGSq_kYQIeQrw5pOw9esOFYPpwznXpwcsdzrWZCA"/>
+<img alt="User" class="w-10 h-10 rounded-full border-2 border-white bg-slate-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb2BXd4AQpBzCqqoVBU9EhZ9oMkC7XTaDWtgjJu8iN7bwvIoe5JJHBlep2pH3Qczi-hkJNCBrRu_kyaBmQ4wslcnuNoR_5rES5aWeSqZ-iFPhPPfNFpEaZZvY20szDJErqos29bspF3LScGrz3KxhLecKTpavvRI-gtDSX9xMJ1ppGVDESrdaw87EAT5Sbq_8D9YoAkom44WJJe-1HmVRkXGb2iW2keWraAhRmGNPFTjyzH_5n0sivzilnlf8SllcDunMFUMDqKA"/>
+<img alt="User" class="w-10 h-10 rounded-full border-2 border-white bg-slate-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrMtL37WkUhG8BMGmDh2T2kvc4WhMxMUWyUKnDhILIGAyNRBvoOFCR36hwOJn5UtddSRwgsbrlg3ePz7OpeCkXlncbKosq71XPAvXPCZ-8BYfGJOMEbi2Nyj8wM0qWyOfqHHgtxczWPG6he__c1_JKBYRumG5tvnpi6FmRigL-10aouJUgyxTusX_0ELhqDqXSjn5R_Nqm2T5zqmUmxmgZYtoQLXZgcIzXA6_BYNkMYda6p_bz4Zh7c6d49zGSaxdrPdwSV6eHgg"/>
+</div>
+<div class="text-left">
+<p class="text-sm font-bold text-slate-900">10k+ Teams</p>
+<p class="text-xs text-slate-500 font-medium">Joined this month</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- END: Hero Section -->
+<!-- BEGIN: Footer Minimal -->
+<footer class="py-12 border-t border-slate-100">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<p class="text-sm text-slate-400">© 2024 Projectly Inc. All rights reserved. Designed for performance.</p>
+</div>
+</footer>
+<!-- END: Footer Minimal -->
+</body></html><!-- MISSING_IMAGES:
+- A very large, high-res image of a team collaborating sits below the text (Replaced with specific placeholder)
+- User avatar 1
+- User avatar 2
+- User avatar 3
+-->

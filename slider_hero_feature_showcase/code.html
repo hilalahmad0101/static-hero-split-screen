@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Modern SaaS Slider Hero</title>
+<!-- Tailwind CSS v3 CDN with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1736cf',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'custom': '8px', // Based on ROUND_EIGHT
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-animations">
+    /* Simple fade transition for slides */
+    .slide-content {
+      transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+    }
+    .slide-hidden {
+      display: none;
+      opacity: 0;
+      transform: translateX(20px);
+    }
+    .slide-active {
+      display: flex;
+      opacity: 1;
+      transform: translateX(0);
+    }
+    /* Dot navigation active state */
+    .dot-active {
+      background-color: #1736cf !important;
+      width: 1.5rem !important;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased">
+<!-- BEGIN: MainHeader -->
+<header class="w-full py-6 px-4 md:px-8 border-b border-slate-100" data-purpose="navigation-bar">
+<div class="max-w-7xl mx-auto flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary rounded-custom flex items-center justify-center">
+<div class="w-4 h-4 bg-white rounded-sm"></div>
+</div>
+<span class="font-bold text-xl tracking-tight">SaaSFlow</span>
+</div>
+<nav class="hidden md:flex gap-8 font-medium text-slate-600 text-sm">
+<a class="hover:text-primary transition-colors" href="#">Features</a>
+<a class="hover:text-primary transition-colors" href="#">Solutions</a>
+<a class="hover:text-primary transition-colors" href="#">Pricing</a>
+<a class="hover:text-primary transition-colors" href="#">Resources</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-sm font-semibold text-slate-700 hover:text-primary">Log in</button>
+<button class="bg-primary text-white px-5 py-2.5 rounded-custom text-sm font-semibold hover:bg-opacity-90 transition-all shadow-lg shadow-primary/20">
+          Get Started
+        </button>
+</div>
+</div>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: HeroSection -->
+<main class="relative overflow-hidden min-h-[80vh] flex items-center" data-purpose="hero-slider-container">
+<!-- Background Decor -->
+<div class="absolute top-0 right-0 -z-10 w-1/3 h-full bg-slate-50/50 skew-x-[-12deg] translate-x-20"></div>
+<div class="max-w-7xl mx-auto px-4 md:px-8 w-full py-20">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<!-- Left Content: Dynamic Slides -->
+<div class="relative min-h-[400px]" data-purpose="slider-text-content">
+<!-- Slide 1: AI Analytics -->
+<div class="slide-content slide-active flex-col gap-6" id="slide-1">
+<span class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider rounded-full w-fit">
+              New: Version 4.0
+            </span>
+<h1 class="text-5xl md:text-6xl font-extrabold leading-tight tracking-tight text-slate-900">
+              Smarter <span class="text-primary">AI Analytics</span> for Teams.
+            </h1>
+<p class="text-lg text-slate-600 max-w-lg leading-relaxed">
+              Uncover hidden insights with our predictive modeling engine. Automate your reporting workflow and focus on making data-driven decisions.
+            </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary text-white px-8 py-4 rounded-custom font-bold hover:scale-[1.02] transition-transform shadow-xl shadow-primary/25">
+                Start Free Trial
+              </button>
+<button class="px-8 py-4 border border-slate-200 rounded-custom font-bold text-slate-700 hover:bg-slate-50 transition-colors">
+                View Demo
+              </button>
+</div>
+</div>
+<!-- Slide 2: Global Scale -->
+<div class="slide-content slide-hidden flex-col gap-6" id="slide-2">
+<span class="inline-block px-3 py-1 bg-green-100 text-green-700 text-xs font-bold uppercase tracking-wider rounded-full w-fit">
+              Cloud Infrastructure
+            </span>
+<h1 class="text-5xl md:text-6xl font-extrabold leading-tight tracking-tight text-slate-900">
+              Deploy at <span class="text-primary">Global Scale</span> instantly.
+            </h1>
+<p class="text-lg text-slate-600 max-w-lg leading-relaxed">
+              Our edge network ensures your application is fast, reliable, and accessible from anywhere in the world with zero downtime.
+            </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary text-white px-8 py-4 rounded-custom font-bold hover:scale-[1.02] transition-transform shadow-xl shadow-primary/25">
+                Scale Now
+              </button>
+<button class="px-8 py-4 border border-slate-200 rounded-custom font-bold text-slate-700 hover:bg-slate-50 transition-colors">
+                Documentation
+              </button>
+</div>
+</div>
+<!-- Slide 3: Enterprise Security -->
+<div class="slide-content slide-hidden flex-col gap-6" id="slide-3">
+<span class="inline-block px-3 py-1 bg-amber-100 text-amber-700 text-xs font-bold uppercase tracking-wider rounded-full w-fit">
+              SOC2 Compliant
+            </span>
+<h1 class="text-5xl md:text-6xl font-extrabold leading-tight tracking-tight text-slate-900">
+              Rock-solid <span class="text-primary">Enterprise Security</span>.
+            </h1>
+<p class="text-lg text-slate-600 max-w-lg leading-relaxed">
+              Rest easy knowing your data is encrypted at rest and in transit. Advanced threat detection and SSO come built-in for every plan.
+            </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-primary text-white px-8 py-4 rounded-custom font-bold hover:scale-[1.02] transition-transform shadow-xl shadow-primary/25">
+                Protect Data
+              </button>
+<button class="px-8 py-4 border border-slate-200 rounded-custom font-bold text-slate-700 hover:bg-slate-50 transition-colors">
+                Security Whitepaper
+              </button>
+</div>
+</div>
+<!-- Slider Navigation: Bottom Dots -->
+<div class="flex gap-2 mt-12" data-purpose="slider-dots">
+<button aria-label="Go to slide 1" class="dot w-3 h-3 rounded-full bg-slate-200 transition-all dot-active" onclick="goToSlide(0)"></button>
+<button aria-label="Go to slide 2" class="dot w-3 h-3 rounded-full bg-slate-200 transition-all" onclick="goToSlide(1)"></button>
+<button aria-label="Go to slide 3" class="dot w-3 h-3 rounded-full bg-slate-200 transition-all" onclick="goToSlide(2)"></button>
+</div>
+</div>
+<!-- Right Side: Persistent Product Screenshot (Interactive) -->
+<div class="relative group" data-purpose="hero-image-display">
+<!-- Glassmorphism card effect behind image -->
+<div class="absolute -inset-4 bg-gradient-to-tr from-primary/10 to-transparent blur-2xl rounded-3xl opacity-50"></div>
+<div class="relative bg-white border border-slate-200 rounded-2xl shadow-2xl overflow-hidden aspect-[4/3]">
+<!-- Dynamic Image Placeholder -->
+<img alt="SaaS Dashboard Preview" class="w-full h-full object-cover transition-opacity duration-300" id="hero-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH8SnTMOg1BQ4B70VwA1Sdc9jBO6K8poFpYz1yjLgl_N_80eyb50GgPARMJG9qbCeBeD6YAFcH5WYsFx45M4qGGOnBBg22c8KZEUjl6zccgjx-kHMg6u-QvdfG4tRgRY-51wMRlVdRROzFWgOMDABD9RfIBsk0xtnoT95YnV_jhYenx0ncQ8egXVb47BuxpQ7k44yF3pxhDPtznkapW4XzVWt78EIeo-2ksUXfMjmYHZm79Nx2IwG3MvJA02-dsMBX4aSNTztm2g"/>
+<!-- Side Arrows for Navigation -->
+<button class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 shadow-lg flex items-center justify-center text-slate-800 hover:text-primary transition-all border border-slate-100 opacity-0 group-hover:opacity-100" onclick="prevSlide()">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 shadow-lg flex items-center justify-center text-slate-800 hover:text-primary transition-all border border-slate-100 opacity-0 group-hover:opacity-100" onclick="nextSlide()">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+<!-- Floaties/Stats -->
+<div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-custom shadow-xl border border-slate-100 animate-bounce transition-all" style="animation-duration: 4s;">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center">
+<svg class="h-6 w-6 text-green-600" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<div>
+<p class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Status</p>
+<p class="font-bold text-slate-800">System Online</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- END: HeroSection -->
+<!-- BEGIN: ScriptHandlers -->
+<script data-purpose="hero-slider-logic">
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide-content');
+    const dots = document.querySelectorAll('.dot');
+    const heroImg = document.getElementById('hero-img');
+    
+    // Custom images for each slide (using placeholders)
+    const slideImages = [
+      'https://placehold.co/800x600/f8fafc/1736cf?text=AI+Analytics+Dashboard',
+      'https://placehold.co/800x600/f8fafc/22c55e?text=Global+Infrastructure',
+      'https://placehold.co/800x600/f8fafc/f59e0b?text=Enterprise+Security+Console'
+    ];
+
+    function updateSlider() {
+      slides.forEach((slide, index) => {
+        if (index === currentSlide) {
+          slide.classList.remove('slide-hidden');
+          slide.classList.add('slide-active');
+          dots[index].classList.add('dot-active');
+        } else {
+          slide.classList.add('slide-hidden');
+          slide.classList.remove('slide-active');
+          dots[index].classList.remove('dot-active');
+        }
+      });
+      
+      // Update the main image with a slight fade
+      heroImg.style.opacity = '0';
+      setTimeout(() => {
+        heroImg.src = slideImages[currentSlide];
+        heroImg.style.opacity = '1';
+      }, 200);
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      updateSlider();
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      updateSlider();
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      updateSlider();
+    }
+
+    // Auto-advance slider every 8 seconds
+    let sliderTimer = setInterval(nextSlide, 8000);
+
+    // Clear timer on manual interaction
+    document.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        clearInterval(sliderTimer);
+      });
+    });
+  </script>
+<!-- END: ScriptHandlers -->
+</body></html>

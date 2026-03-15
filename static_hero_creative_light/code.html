@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Creative Agency - We Build Digital Experiences</title>
+<!-- Google Fonts: Inter and a bold Serif for the headline -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1736cf',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          borderRadius: {
+            'custom': '8px',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="typography">
+    /* Custom serif sizing and letter spacing for high-energy feel */
+    .hero-headline {
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+  </style>
+<style data-purpose="layout">
+    /* Ensuring the hero takes full viewport height where possible */
+    .min-h-screen-75 {
+      min-height: 75vh;
+    }
+    /* Vertical divider styling */
+    .vertical-divider {
+      width: 1px;
+      background-color: rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900 font-sans antialiased">
+<!-- BEGIN: MainHeader -->
+<header class="w-full border-b border-gray-100" data-purpose="navigation-header">
+<nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+<div class="flex items-center space-x-2" data-purpose="brand-logo">
+<div class="w-8 h-8 bg-primary rounded-custom"></div>
+<span class="text-xl font-bold tracking-tight">VIBRANT.</span>
+</div>
+<div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-widest text-gray-600">
+<a class="hover:text-primary transition-colors" href="#">Work</a>
+<a class="hover:text-primary transition-colors" href="#">Services</a>
+<a class="hover:text-primary transition-colors" href="#">About</a>
+<a class="hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div>
+<button class="bg-black text-white px-6 py-2 rounded-custom font-semibold text-sm hover:bg-primary transition-all duration-300">
+          Start a Project
+        </button>
+</div>
+</nav>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: HeroSection -->
+<main class="relative w-full overflow-hidden" data-purpose="hero-container">
+<section class="flex flex-col md:flex-row min-h-screen-75">
+<!-- Left Column: Content -->
+<div class="w-full md:w-1/2 flex items-center justify-center p-8 md:p-16 lg:p-24" data-purpose="hero-content-left">
+<div class="max-w-xl">
+<span class="inline-block py-1 px-3 bg-blue-50 text-primary text-xs font-bold uppercase tracking-widest rounded-full mb-6">
+            Creative Strategy &amp; Design
+          </span>
+<h1 class="hero-headline font-serif text-6xl md:text-7xl lg:text-8xl font-black mb-8">
+            We Build <br/> <span class="text-primary italic">Digital</span> <br/> Experiences
+          </h1>
+<p class="text-lg md:text-xl text-gray-600 mb-10 leading-relaxed max-w-md">
+            A high-performance creative agency focused on crafting bold narratives and cutting-edge digital products for brands that dare to lead.
+          </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-white px-8 py-4 rounded-custom font-bold text-lg hover:shadow-lg hover:shadow-primary/30 transition-all">
+              View Our Portfolio
+            </button>
+<button class="border-2 border-gray-200 text-gray-900 px-8 py-4 rounded-custom font-bold text-lg hover:border-primary transition-all">
+              Meet the Team
+            </button>
+</div>
+<!-- Social Proof / Energy Indicator -->
+<div class="mt-16 pt-8 border-t border-gray-100 flex items-center space-x-8">
+<div class="flex flex-col">
+<span class="text-3xl font-bold">150+</span>
+<span class="text-xs uppercase text-gray-400 font-bold tracking-tighter">Awards Won</span>
+</div>
+<div class="flex flex-col">
+<span class="text-3xl font-bold">12k</span>
+<span class="text-xs uppercase text-gray-400 font-bold tracking-tighter">Happy Users</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Vertical Divider -->
+<div class="hidden md:block vertical-divider"></div>
+<!-- Right Column: Abstract Image -->
+<div class="w-full md:w-1/2 h-[500px] md:h-auto relative overflow-hidden" data-purpose="hero-visual-right">
+<!-- Vibrant Abstract Image Placeholder -->
+<img alt="Colorful abstract digital art representation" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_YS0nuNSY7qmESf8Lgq_iM6CwaJTt1zh1DLtOCZlfzPHwYhrQHYUmTcLp80DR8rTC60-c5o5xhC5BcuCljw-hSiur43jPJqwyvy2dTMqiugWLGGLLjj1bok2cmbSLDtzdzn6H1kTvlySoSA4xvBahVRbH2dVOWRd2O_wcjMS0_zYb4KMLRGP3u3kVIGC1sWtj2MWEBI5_jv-y2WxZV_0xVf8hENd80fI-jyNCXhGy-YUUAYZkE36fizSgDhcRxWDqzXmE4hDLOQ"/>
+<!-- Overlay Element for added "energy" -->
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent mix-blend-overlay"></div>
+<!-- Floating Badge -->
+<div class="absolute bottom-10 left-10 bg-white p-6 rounded-custom shadow-2xl max-w-xs hidden lg:block" data-purpose="floating-ui">
+<p class="text-sm font-medium italic text-gray-500 mb-2">"The future of web interaction is here, and it's vibrant."</p>
+<div class="flex items-center space-x-3">
+<div class="w-10 h-10 rounded-full bg-gray-200"></div>
+<div>
+<p class="text-sm font-bold">Alex Rivera</p>
+<p class="text-xs text-gray-400">Chief Design Officer</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- END: HeroSection -->
+<!-- BEGIN: FooterMarquee -->
+<footer class="bg-gray-50 py-10 border-t border-gray-200">
+<div class="max-w-7xl mx-auto px-6 overflow-hidden">
+<p class="text-center text-xs font-bold uppercase tracking-[0.3em] text-gray-400 mb-8">Trusted by Global Innovators</p>
+<div class="flex justify-between items-center opacity-40 grayscale filter gap-8 flex-wrap">
+<span class="text-2xl font-black">TECHCORP</span>
+<span class="text-2xl font-black">LUMINA</span>
+<span class="text-2xl font-black">NEXUS</span>
+<span class="text-2xl font-black">AETHER</span>
+<span class="text-2xl font-black">VELOCITY</span>
+</div>
+</div>
+</footer>
+<!-- END: FooterMarquee -->
+</body></html>

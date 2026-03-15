@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221610",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>TechStart - The Future of AI</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-6 md:px-20 py-4 bg-background-light dark:bg-background-dark/95 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<div class="size-8 flex items-center justify-center bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined text-2xl">bolt</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-tight">TechStart</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-center items-center gap-10">
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">Product</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">Solutions</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">Pricing</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex min-w-[100px] cursor-pointer items-center justify-center rounded-xl h-11 px-4 text-slate-900 dark:text-slate-100 text-sm font-bold border border-primary/30 hover:bg-primary/10 transition-all">
+<span>Log In</span>
+</button>
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-xl h-11 px-6 bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20 hover:scale-105 transition-all">
+<span>Get Started</span>
+</button>
+</div>
+</header>
+<!-- Main Content Container -->
+<main class="flex-1">
+<div class="@container w-full">
+<div class="@[480px]:p-6">
+<!-- Hero Section -->
+<div class="relative flex min-h-[85vh] flex-col items-center justify-center overflow-hidden @[480px]:rounded-3xl p-8 md:p-16 text-center" data-alt="Digital network planet Earth viewed from space" style="background: linear-gradient(rgba(34, 22, 16, 0.85), rgba(34, 22, 16, 0.7)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;q=80&amp;w=2072') center/cover no-repeat;">
+<!-- Glowing Orb Accents -->
+<div class="absolute top-1/4 left-1/4 w-64 h-64 bg-primary/20 rounded-full blur-[100px]"></div>
+<div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="relative z-10 flex flex-col gap-8 max-w-4xl">
+<div class="inline-flex self-center items-center gap-2 px-3 py-1 rounded-full bg-primary/20 border border-primary/30 text-primary text-xs font-bold uppercase tracking-wider mb-2">
+<span class="flex h-2 w-2 rounded-full bg-primary"></span>
+                                    Now in Public Beta
+                                </div>
+<h1 class="text-white text-5xl md:text-7xl lg:text-8xl font-black leading-[1.1] tracking-tighter drop-shadow-2xl">
+                                    Accelerate Your <br/>
+<span class="text-primary italic">Digital Evolution</span>
+</h1>
+<p class="text-slate-300 text-lg md:text-xl font-normal leading-relaxed max-w-2xl mx-auto drop-shadow-md">
+                                    Unleash the power of enterprise-grade AI infrastructure. Scale your operations, automate complex workflows, and stay ahead of the curve.
+                                </p>
+<div class="flex flex-wrap gap-4 justify-center mt-4">
+<button class="flex min-w-[200px] cursor-pointer items-center justify-center gap-2 rounded-xl h-14 px-8 bg-primary text-white text-lg font-bold shadow-2xl shadow-primary/40 hover:-translate-y-1 transition-all">
+<span>Start Free Trial</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="flex min-w-[200px] cursor-pointer items-center justify-center gap-2 rounded-xl h-14 px-8 bg-white/10 text-white text-lg font-bold backdrop-blur-md border border-white/20 hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined">play_circle</span>
+<span>Watch Demo</span>
+</button>
+</div>
+<div class="mt-12 flex flex-col items-center gap-4">
+<p class="text-slate-400 text-xs font-semibold uppercase tracking-widest">Trusted by innovators at</p>
+<div class="flex flex-wrap justify-center gap-8 opacity-60 grayscale brightness-200">
+<span class="text-xl font-black tracking-tighter">VOLTA</span>
+<span class="text-xl font-black tracking-tighter">NEXUS</span>
+<span class="text-xl font-black tracking-tighter">ZENITH</span>
+<span class="text-xl font-black tracking-tighter">ORBIT</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col gap-8 px-10 py-12 text-center border-t border-primary/10">
+<div class="flex flex-wrap items-center justify-center gap-10">
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary transition-colors" href="#">Cookie Policy</a>
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary transition-colors" href="#">Trust Center</a>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex justify-center gap-6">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">language</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">hub</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">terminal</span></a>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">© 2024 TechStart Inc. Built for the future of enterprise.</p>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221610",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .subtle-grid {
+            background-size: 40px 40px;
+            background-image: radial-gradient(circle, #ec5b1310 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative min-h-screen w-full flex flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-primary/20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center size-8 bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined text-xl">layers</span>
+</div>
+<span class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">SaaS<span class="text-primary">UI</span></span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Components</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Guidelines</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Figma Kit</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Pricing</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="hidden sm:inline-flex px-4 py-2 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:text-primary transition-colors">Log In</button>
+<button class="inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold bg-primary text-white rounded-lg hover:brightness-110 transition-all shadow-lg shadow-primary/20">
+                        Get Started
+                    </button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<main class="relative flex-1 flex flex-col items-center justify-center px-6 py-20 lg:py-32 subtle-grid">
+<!-- Decorative Elements -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-full pointer-events-none opacity-50 overflow-hidden">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/10 blur-[100px] rounded-full"></div>
+<div class="absolute bottom-[10%] right-[-10%] w-[30%] h-[30%] bg-primary/5 blur-[80px] rounded-full"></div>
+</div>
+<div class="relative z-10 max-w-4xl w-full text-center flex flex-col items-center">
+<!-- Badge -->
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-wider mb-8">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                    Now in Version 2.0
+                </div>
+<!-- Headline -->
+<h1 class="text-5xl md:text-7xl font-black text-slate-900 dark:text-white leading-[1.1] tracking-tight mb-6">
+                    Design systems that <br/>
+<span class="text-primary italic">actually</span> scale.
+                </h1>
+<!-- Subheadline -->
+<p class="text-lg md:text-xl text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed mb-10">
+                    A collection of production-ready components and tools for modern product teams. Build consistent, accessible, and high-performance interfaces in minutes.
+                </p>
+<!-- CTAs -->
+<div class="flex flex-col sm:flex-row items-center gap-4 w-full justify-center">
+<button class="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 bg-primary text-white font-bold rounded-xl shadow-xl shadow-primary/25 hover:translate-y-[-2px] transition-all">
+<span>Get Started Free</span>
+<span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+<button class="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 bg-white dark:bg-slate-800 text-slate-900 dark:text-white font-bold rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">
+<span class="material-symbols-outlined text-xl">auto_awesome</span>
+<span>View Components</span>
+</button>
+</div>
+<!-- Social Proof / Logos -->
+<div class="mt-20 w-full">
+<p class="text-xs font-bold uppercase tracking-[0.2em] text-slate-400 dark:text-slate-500 mb-8">Trusted by industry leaders</p>
+<div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+<div class="h-8 w-24 bg-slate-400 dark:bg-slate-600 rounded flex items-center justify-center text-[10px] text-white font-bold uppercase" data-alt="Abstract company logo one grayscale">Company One</div>
+<div class="h-8 w-24 bg-slate-400 dark:bg-slate-600 rounded flex items-center justify-center text-[10px] text-white font-bold uppercase" data-alt="Abstract company logo two grayscale">Company Two</div>
+<div class="h-8 w-24 bg-slate-400 dark:bg-slate-600 rounded flex items-center justify-center text-[10px] text-white font-bold uppercase" data-alt="Abstract company logo three grayscale">Company Three</div>
+<div class="h-8 w-24 bg-slate-400 dark:bg-slate-600 rounded flex items-center justify-center text-[10px] text-white font-bold uppercase" data-alt="Abstract company logo four grayscale">Company Four</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Preview Image Container -->
+<div class="max-w-6xl mx-auto px-6 pb-20">
+<div class="relative rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-2xl overflow-hidden p-2">
+<div class="bg-slate-50 dark:bg-slate-950 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800">
+<div class="h-10 border-b border-slate-200 dark:border-slate-800 flex items-center px-4 gap-2">
+<div class="flex gap-1.5">
+<div class="size-2.5 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+<div class="size-2.5 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+<div class="size-2.5 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+<div class="mx-auto w-1/3 h-5 bg-slate-200 dark:bg-slate-800 rounded-md"></div>
+</div>
+<div class="aspect-video w-full bg-gradient-to-br from-primary/10 via-background-light to-primary/5 dark:from-primary/20 dark:via-background-dark dark:to-primary/10 flex items-center justify-center" data-alt="Dashboard interface preview with clean data visualizations">
+<div class="grid grid-cols-3 gap-6 p-12 w-full h-full opacity-60">
+<div class="h-full bg-white dark:bg-slate-800 rounded-lg shadow-sm"></div>
+<div class="col-span-2 h-full bg-white dark:bg-slate-800 rounded-lg shadow-sm"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="py-12 border-t border-slate-200 dark:border-slate-800 text-center">
+<p class="text-sm text-slate-500 dark:text-slate-400">© 2024 SaaSUI System. All rights reserved.</p>
+</footer>
+</div>
+</body></html>

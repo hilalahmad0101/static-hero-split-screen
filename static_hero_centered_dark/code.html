@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fintech Hero - The Future of Fintech is Here</title>
+<!-- BEGIN: External Resources -->
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- END: External Resources -->
+<!-- BEGIN: Tailwind Configuration -->
+<script data-purpose="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1736cf',
+            dark: '#0a0a0b',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'custom': '8px',
+          },
+        }
+      }
+    }
+  </script>
+<!-- END: Tailwind Configuration -->
+<!-- BEGIN: Custom Styles -->
+<style data-purpose="background-animations">
+    /* Subtle radial gradient to create depth in the dark background */
+    .hero-gradient-bg {
+      background: radial-gradient(circle at 50% -20%, #1e293b 0%, #0a0a0b 100%);
+    }
+
+    /* Floating animation for the 3D illustration */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0px); }
+    }
+    .animate-float {
+      animation: float 6s ease-in-out infinite;
+    }
+
+    /* Glow effect behind the illustration */
+    .glow-effect {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(23, 54, 207, 0.15) 0%, rgba(23, 54, 207, 0) 70%);
+      filter: blur(40px);
+      z-index: -1;
+    }
+  </style>
+<!-- END: Custom Styles -->
+</head>
+<body class="bg-dark text-white font-sans antialiased overflow-x-hidden">
+<!-- BEGIN: Hero Section -->
+<section class="hero-gradient-bg min-h-screen flex flex-col items-center justify-center relative px-6 py-20 overflow-hidden" data-purpose="hero-container">
+<!-- BEGIN: Content Wrapper -->
+<div class="max-w-4xl w-full text-center z-10" data-purpose="hero-content">
+<!-- Headline -->
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-gray-400">
+        The Future of Fintech <br class="hidden md:block"/> is Here
+      </h1>
+<!-- Description -->
+<p class="text-lg md:text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+        Experience the next generation of digital finance. Seamlessly manage assets, 
+        invest with precision, and scale your wealth with our institutional-grade platform.
+      </p>
+<!-- CTA Button -->
+<div class="flex justify-center mb-16" data-purpose="hero-cta">
+<button class="bg-primary hover:bg-blue-700 text-white font-bold py-4 px-10 rounded-custom transition-all duration-300 transform hover:scale-105 shadow-[0_0_20px_rgba(23,54,207,0.4)]">
+          Join the Waitlist
+        </button>
+</div>
+</div>
+<!-- END: Content Wrapper -->
+<!-- BEGIN: Visual Asset -->
+<div class="relative w-full max-w-3xl mx-auto flex justify-center" data-purpose="hero-illustration">
+<!-- Glow behind the image -->
+<div class="glow-effect top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
+<!-- 3D Abstract Illustration Placeholder -->
+<div class="animate-float">
+<img alt="3D Abstract Credit Card and Coins Illustration" class="w-full h-auto object-contain drop-shadow-2xl" data-purpose="main-hero-image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQDMk-Yqpavwgxw_rRf1sEVUEIq3nrFm4CtizRqItkNbctLhPPKjZjPRSLv6EP2boGfXVhd0ptq1nUkCwG1daKZMUdzElbwsh8EUoRIjxrhX9V0-rnsvf6iNUYJAu-gFixBUPQ0zXb88pp5u6IqRUiRjV8pK9gSqu6soszMjjOdCfLLFIfl41lSShwRINNTzl2w-6u7gZaec1WFJ6mCFXgVUALNgOAeeBc2yB9Y0F6CC2N2ZzkGiv4IY8TyAhLyPY5AnR1ScVuDw"/>
+</div>
+</div>
+<!-- END: Visual Asset -->
+<!-- Optional Background Decorations -->
+<div class="absolute top-0 left-0 w-full h-full pointer-events-none opacity-20">
+<div class="absolute top-1/4 left-1/4 w-px h-64 bg-gradient-to-b from-transparent via-primary to-transparent"></div>
+<div class="absolute bottom-1/4 right-1/4 w-px h-64 bg-gradient-to-b from-transparent via-primary to-transparent"></div>
+</div>
+</section>
+<!-- END: Hero Section -->
+</body></html>

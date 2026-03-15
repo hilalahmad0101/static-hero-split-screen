@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SaaS Hero - Launch Your Store</title>
+<!-- Tailwind CSS v3 with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1736cf',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'custom': '8px',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="animations">
+    @keyframes float {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-20px) rotate(2deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+    .animate-float {
+      animation: float 6s ease-in-out infinite;
+    }
+    .glass-effect {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 font-sans antialiased text-slate-900">
+<!-- BEGIN: Navigation -->
+<nav class="fixed top-0 w-full z-50 glass-effect border-b border-slate-200" data-purpose="main-navigation">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between h-16 items-center">
+<!-- Logo -->
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary rounded-custom flex items-center justify-center">
+<svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<span class="text-xl font-bold tracking-tight">ShopSwift</span>
+</div>
+<!-- Desktop Menu -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">Features</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">Pricing</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#">Resources</a>
+<a class="px-4 py-2 text-sm font-semibold text-white bg-primary rounded-custom hover:opacity-90 transition-all shadow-sm" href="#">Get Started</a>
+</div>
+<!-- Mobile Menu Toggle (Simplified) -->
+<div class="md:hidden">
+<button class="p-2 text-slate-600">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- END: Navigation -->
+<!-- BEGIN: HeroSection -->
+<main class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden" data-purpose="hero-container">
+<!-- Background Accents -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full -z-10 pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/5 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[30%] h-[30%] bg-blue-400/10 rounded-full blur-[100px]"></div>
+</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+<!-- BEGIN: HeroText -->
+<div class="flex-1 text-center lg:text-left" data-purpose="hero-content-left">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-6">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+            New: AI Store Builder
+          </div>
+<h1 class="text-5xl lg:text-7xl font-extrabold text-slate-900 leading-[1.1] mb-6">
+            Launch Your Store <br class="hidden lg:block"/>
+<span class="text-primary">in Minutes.</span>
+</h1>
+<p class="text-lg lg:text-xl text-slate-600 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            The all-in-one e-commerce platform for modern brands. Scale faster, sell smarter, and manage everything from a single intuitive dashboard.
+          </p>
+<div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+<button class="w-full sm:w-auto px-8 py-4 bg-primary text-white font-bold rounded-custom text-lg hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200" data-purpose="cta-primary">
+              Start Free Trial
+            </button>
+<button class="w-full sm:w-auto px-8 py-4 bg-white text-slate-700 font-bold rounded-custom text-lg border border-slate-200 hover:bg-slate-50 transition-all duration-200 flex items-center justify-center gap-2" data-purpose="cta-secondary">
+<svg class="w-5 h-5" fill="currentColor" viewbox="0 0 20 20"><path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6zM14.553 7.106A1 1 0 0014 8v4a1 1 0 00.553.894l2 1A1 1 0 0018 13V7a1 1 0 00-1.447-.894l-2 1z"></path></svg>
+              Watch Demo
+            </button>
+</div>
+<!-- Trust Badges -->
+<div class="mt-12 flex flex-col items-center lg:items-start">
+<p class="text-sm font-semibold text-slate-400 uppercase tracking-widest mb-4">Trusted by over 10,000+ stores</p>
+<div class="flex flex-wrap justify-center lg:justify-start gap-8 opacity-50 grayscale">
+<div class="font-bold text-xl">BRAND_A</div>
+<div class="font-bold text-xl">BRAND_B</div>
+<div class="font-bold text-xl">BRAND_C</div>
+</div>
+</div>
+</div>
+<!-- END: HeroText -->
+<!-- BEGIN: HeroVisual -->
+<div class="flex-1 relative w-full max-w-[600px] aspect-square" data-purpose="hero-content-right">
+<!-- Main Floating Image Container -->
+<div class="relative w-full h-full flex items-center justify-center">
+<!-- 3D Element Placeholder - Floating Package/Cart -->
+<div class="relative z-10 animate-float">
+<img alt="3D E-commerce Illustration" class="w-full h-auto drop-shadow-2xl rounded-2xl" data-purpose="hero-illustration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtcXzVdGKE2pNXLkriWi552e4ybl_6f1lVg3wMTKKbqFgutqYGxa7h0fJxP6TSRawGKgRYA8ZRJbO21JTyJkNhCDtw5ZN4DaphmAYloywLQJ-Wfr8PY8W1zYuW244e6Gt_p__Ske84d_H8ohkNOBL5b35oS_tYXLyaGpl-0C4Mxtikucn0XSl93djVXWwuPC4ZXp02HCoeAdyu4ZH5S8THz2_dP4_Dn8MXcJBldRYmHXTdzM3KSrw5D9lrNTQPPvZNweQAGSVm3w"/>
+<!-- Floating Stats Card -->
+<div class="absolute -bottom-6 -left-6 glass-effect p-4 rounded-custom shadow-xl animate-float [animation-delay:1s]">
+<div class="flex items-center gap-3">
+<div class="bg-green-100 p-2 rounded-full">
+<svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<p class="text-xs text-slate-500 font-medium">Daily Revenue</p>
+<p class="text-lg font-bold text-slate-900">+$12,450.00</p>
+</div>
+</div>
+</div>
+<!-- Floating Success Card -->
+<div class="absolute top-10 -right-8 glass-effect p-4 rounded-custom shadow-xl animate-float [animation-delay:2s]">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<p class="text-sm font-semibold text-slate-800">Order #4292 Shipped</p>
+</div>
+</div>
+</div>
+<!-- Background Decorative Circles -->
+<div class="absolute inset-0 -z-10 flex items-center justify-center">
+<div class="w-[80%] h-[80%] rounded-full border-2 border-primary/10 border-dashed animate-[spin_20s_linear_infinite]"></div>
+<div class="absolute w-[60%] h-[60%] rounded-full border border-primary/5"></div>
+</div>
+</div>
+</div>
+<!-- END: HeroVisual -->
+</div>
+</div>
+</main>
+<!-- END: HeroSection -->
+</body></html>

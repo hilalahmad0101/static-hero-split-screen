@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Modern SaaS Slider Hero</title>
+<!-- Tailwind CSS v3 with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- BEGIN: Theme Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1736cf',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            'theme': '8px', // Based on ROUND_EIGHT
+          },
+          animation: {
+            'gradient-x': 'gradient-x 15s ease infinite',
+          },
+          keyframes: {
+            'gradient-x': {
+              '0%, 100%': {
+                'background-size': '200% 200%',
+                'background-position': 'left center'
+              },
+              '50%': {
+                'background-size': '200% 200%',
+                'background-position': 'right center'
+              }
+            }
+          }
+        }
+      }
+    }
+  </script>
+<!-- END: Theme Configuration -->
+<style data-purpose="layout">
+    body {
+      background-color: #0a0a0a;
+      color: #ffffff;
+      margin: 0;
+      overflow-x: hidden;
+    }
+    .hero-container {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+    .slider-track {
+      display: flex;
+      transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1);
+      width: 300%; /* Three slides */
+    }
+    .slide-item {
+      width: 100%;
+      flex-shrink: 0;
+    }
+  </style>
+<style data-purpose="animated-background">
+    /* High-quality animated gradient background */
+    .bg-animated {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background: linear-gradient(-45deg, #0a0a0a, #1736cf22, #000000, #1736cf44);
+      background-size: 400% 400%;
+      animation: gradient-flow 15s ease infinite;
+    }
+    @keyframes gradient-flow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased">
+<!-- BEGIN: Hero Section -->
+<section class="hero-container relative overflow-hidden" id="hero-slider">
+<!-- Animated Gradient Background -->
+<div class="bg-animated" data-purpose="background-layer"></div>
+<!-- Main Content Wrapper -->
+<div class="container mx-auto px-4 z-10 text-center">
+<!-- BEGIN: Sliding Text Area -->
+<div class="overflow-hidden mb-12" data-purpose="slider-viewport">
+<div class="slider-track" id="slider-track">
+<!-- Slide 1: Innovate -->
+<div class="slide-item px-4">
+<h1 class="text-6xl md:text-8xl font-extrabold tracking-tight mb-6">
+              Innovate<span class="text-primary">.</span>
+</h1>
+<p class="text-xl md:text-2xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
+              Transform your digital landscape with cutting-edge solutions that redefine industry standards.
+            </p>
+</div>
+<!-- Slide 2: Collaborate -->
+<div class="slide-item px-4">
+<h1 class="text-6xl md:text-8xl font-extrabold tracking-tight mb-6">
+              Collaborate<span class="text-primary">.</span>
+</h1>
+<p class="text-xl md:text-2xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
+              Break down silos and empower your teams to work together seamlessly across any border.
+            </p>
+</div>
+<!-- Slide 3: Accelerate -->
+<div class="slide-item px-4">
+<h1 class="text-6xl md:text-8xl font-extrabold tracking-tight mb-6">
+              Accelerate<span class="text-primary">.</span>
+</h1>
+<p class="text-xl md:text-2xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
+              Scale your operations at lightning speed and stay ahead of the competition effortlessly.
+            </p>
+</div>
+</div>
+</div>
+<!-- END: Sliding Text Area -->
+<!-- BEGIN: Fixed CTA Section -->
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center" data-purpose="fixed-ctas">
+<button class="px-8 py-4 bg-primary text-white font-bold rounded-theme hover:bg-opacity-90 transition-all duration-300 min-w-[180px] shadow-lg shadow-primary/20">
+          Get Started Now
+        </button>
+<button class="px-8 py-4 bg-white/10 text-white font-bold rounded-theme hover:bg-white/20 transition-all duration-300 min-w-[180px] border border-white/20 backdrop-blur-sm">
+          Watch Demo
+        </button>
+</div>
+<!-- END: Fixed CTA Section -->
+<!-- Slide Indicators -->
+<div class="mt-12 flex justify-center gap-3" data-purpose="slide-navigation">
+<button class="w-12 h-1 rounded-full bg-primary/30 transition-all duration-300 slide-dot active:bg-primary" data-index="0" onclick="goToSlide(0)"></button>
+<button class="w-12 h-1 rounded-full bg-primary/30 transition-all duration-300 slide-dot" data-index="1" onclick="goToSlide(1)"></button>
+<button class="w-12 h-1 rounded-full bg-primary/30 transition-all duration-300 slide-dot" data-index="2" onclick="goToSlide(2)"></button>
+</div>
+</div>
+</section>
+<!-- END: Hero Section -->
+<!-- BEGIN: Slider Logic -->
+<script data-purpose="slider-functionality">
+    let currentSlide = 0;
+    const totalSlides = 3;
+    const track = document.getElementById('slider-track');
+    const dots = document.querySelectorAll('.slide-dot');
+
+    function updateSlider() {
+      // Calculate translate percentage
+      const translateValue = -(currentSlide * (100 / totalSlides));
+      track.style.transform = `translateX(${translateValue}%)`;
+
+      // Update dots
+      dots.forEach((dot, index) => {
+        if (index === currentSlide) {
+          dot.classList.add('bg-primary');
+          dot.classList.remove('bg-primary/30');
+        } else {
+          dot.classList.remove('bg-primary');
+          dot.classList.add('bg-primary/30');
+        }
+      });
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      updateSlider();
+      resetInterval();
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % totalSlides;
+      updateSlider();
+    }
+
+    // Auto-advance
+    let slideInterval = setInterval(nextSlide, 5000);
+
+    function resetInterval() {
+      clearInterval(slideInterval);
+      slideInterval = setInterval(nextSlide, 5000);
+    }
+
+    // Initial state
+    updateSlider();
+  </script>
+<!-- END: Slider Logic -->
+</body></html>
